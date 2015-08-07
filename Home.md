@@ -9,7 +9,7 @@ To run the program correctly you need to install PIL for your Python.
 
 1. Install the PIL-1.1.7.win32-py2.7.exe in the **pil for windows** folder
 
-2. Put your image files (e.g png ) into the **input** folder 
+2. Put your image files (e.g. png ) into the **input** folder 
 
    python batch_img_resize.py
 
@@ -21,7 +21,7 @@ To run the program correctly you need to install PIL for your Python.
 
 2. sudo pip install pillow 
 
-3. Put your image files (e.g png ) into the **input** folder 
+3. Put your image files (e.g. png ) into the **input** folder 
 
    python batch_img_resize.py
 
