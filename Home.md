@@ -7,7 +7,13 @@ To run the program correctly you need to install PIL for your Python.
 
 **For Windows**
 
-1.
+1. Install the PIL-1.1.7.win32-py2.7.exe in the **pil for windows** folder
+
+2. Put your image files (e.g png ) into the **input** folder 
+
+   python batch_img_resize.py
+
+   And you can see the results in the **output** folder
 
 **For Mac OS X (10.10)**
 
