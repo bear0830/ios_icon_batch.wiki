@@ -12,4 +12,5 @@ To run the program correctly you need to install PIL for your Python.
 **For Mac OS X (10.10)**
 
 1.sudo easy_install pip
+
 2.sudo pip install pillow 
