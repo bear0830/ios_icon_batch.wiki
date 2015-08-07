@@ -11,6 +11,12 @@ To run the program correctly you need to install PIL for your Python.
 
 **For Mac OS X (10.10)**
 
-1.sudo easy_install pip
+1. sudo easy_install pip
 
-2.sudo pip install pillow 
+2. sudo pip install pillow 
+
+3. Put your image files (e.g png ) into the **input** folder 
+
+   python batch_img_resize.py
+
+   And you can see the results in the **output** folder
